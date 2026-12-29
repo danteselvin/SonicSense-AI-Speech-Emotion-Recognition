@@ -1,0 +1,3 @@
+# Use in a dedicated environment to load the archived scikit-learn 1.6.0 model.
+-r audio.txt
+scikit-learn==1.6.0

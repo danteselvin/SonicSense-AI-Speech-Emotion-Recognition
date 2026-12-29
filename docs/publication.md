@@ -1,0 +1,7 @@
+# Dataset and publication
+
+The source dataset is the Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS), by Steven R. Livingstone and Frank A. Russo. The authors publish the dataset under **CC BY-NC-SA 4.0**. The license requires attribution, restricts commercial use, and applies ShareAlike when distributing adapted material. The local copy's file inventory is consistent with the audio-only speech subset. Its origin and checksums have not been independently authenticated against a publisher archive. [Dataset DOI](https://doi.org/10.5281/zenodo.1188976) · [Publisher licensing](https://smartlaboratory.org/resources/speech-song-database-ravdess/) · [License terms](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+The Phase 1 use is local compatibility testing and development. Review the terms for the intended public use of any RAVDESS audio or trained weights before including them in a release. An independently authorized demo recording needs its own documented permission. The existing root recording and its Gradio copy have unverified provenance and stay private. Code licensing is a separate decision for the project owner.
+
+The publication exclusions cover the raw dataset, model binaries, local recordings, Gradio flagging exports, virtual environments, caches, and common secret files. Before the first public push or deployment, inspect the exact release file list and deployment context for excluded assets, private information, and unpublished weights. Public publication and live deployment require owner approval.
